@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PixelArena — Ігровий клуб</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">PA</div>
+    <div>
+      <h1>PixelArena — Ігровий клуб</h1>
+      <p class="slogan">Твій простір для перемог, командних каток і кіберспорту</p>
+    </div>
+  </header>
+
+  <nav class="menu">
+    <ul>
+      <li><a href="#" class="active">Головна</a></li>
+      <li><a href="#about">Ігри</a></li>
+      <li><a href="#cards">Турніри та зони</a></li>
+      <li><a href="#contacts">Контакти</a></li>
+    </ul>
+  </nav>
+
+  <main class="content">
+    <section class="hero" id="about">
+      <h2>Ласкаво просимо до ігрового клубу PixelArena</h2>
+      <p>Сучасні ігрові ПК, консолі та комфортна атмосфера для друзів і кіберспортивних команд. Заходь потренуватись, пограти після уроків або взяти участь у вечірньому турнірі.</p>
+      <a href="#cards" class="btn">Обрати ігрову зону</a>
+    </section>
+
+    <section class="cards" id="cards">
+      <article class="card">
+        <h3>ПК-зона</h3>
+        <p>Потужні комп'ютери з моніторами 240 Гц та популярними іграми: CS2, Valorant, Dota 2.</p>
+      </article>
+      <article class="card">
+        <h3>Консольна зона</h3>
+        <p>Великі екрани, зручні дивани, EA FC та файтинги для гри удвох або компанією.</p>
+      </article>
+      <article class="card">
+        <h3>Турніри та кіберспорт</h3>
+        <p>Щотижневі аматорські турніри, командні тренування та розіграші бонусних годин.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacts">
+    <p>&copy; 2026 [10 ІМ'Я ТА ПРІЗВИЩЕ], 11 клас</p>
+    <p>[11 EMAIL АБО СОЦМЕРЕЖА]</p>
+  </footer>
+
+</body>
+</html>
